@@ -33,7 +33,7 @@ import pandas as pd
 from chromadb.errors import NotFoundError
 
 EMBED_MODEL = "text-embedding-3-small"
-LLM_MODEL = "gpt-6.1-terra"
+LLM_MODEL = "gpt-6.1-sol"
 TOP_K = 5
 FUSION_NUM_QUERIES = 1
 CHROMA_COLLECTION = "alpha_detective"
