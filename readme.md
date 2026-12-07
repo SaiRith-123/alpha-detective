@@ -90,7 +90,7 @@ This hybrid architecture allows the system to handle both **semantic questions**
                   ┌─────────────────────────┐
                   │      LLM Generation     │
                   │                         │
-                  │      GPT-3.5-Turbo      │
+                  │      gpt-6.1-terra      │
                   │      Strict Prompting   │
                   └────────────┬────────────┘
                                │
@@ -267,7 +267,7 @@ alpha-detective/
 | Vector Database  | ChromaDB             | Vector storage              |
 | Sparse Retrieval | BM25                 | Keyword-based search        |
 | Fusion           | QueryFusionRetriever | Hybrid retrieval            |
-| LLM              | GPT-3.5-Turbo        | Answer generation           |
+| LLM              | GPT-6.1-TERRA        | Answer generation           |
 | Frontend         | Streamlit            | Interactive web application |
 | Data Processing  | Python / Pandas      | Dataset preparation         |
 
@@ -485,7 +485,7 @@ Query Processing
        Strict Prompt
               │
               ▼
-        GPT-3.5-Turbo
+        GPT-6.1-TERRA
               │
               ▼
        Grounded Answer
